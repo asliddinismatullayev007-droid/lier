@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Moon Light Lier</title>
+  <style>
+    :root{--bg:#0f1724;--card:#0b1220;--accent:#ffb86b;--muted:#9aa7bf}
+    html,body{height:100%;margin:0;font-family:Inter,system-ui,Arial;background:linear-gradient(180deg,#071028 0%, #0c1630 100%);color:#e6eef8;display:flex;align-items:center;justify-content:center}
+    .card{width:350px;padding:22px;border-radius:18px;background:linear-gradient(135deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));box-shadow:0 8px 30px rgba(2,6,23,0.6);text-align:center;position:relative;overflow:hidden}
+    h1{margin:6px 0 0;font-size:22px;letter-spacing:1px}
+    p{color:var(--muted);font-size:14px;margin:10px 0 18px}
+    .badge{display:inline-block;padding:8px 14px;border-radius:999px;background:rgba(255,184,107,0.12);color:var(--accent);font-weight:600}
+
+    .anim-wrap{height:150px;display:flex;align-items:center;justify-content:center;margin-bottom:16px;position:relative}
+    .moon{position:absolute;top:-40px;left:50%;transform:translateX(-50%);width:80px;height:80px;background:radial-gradient(circle at 30% 30%, #fff4cc, #e6d48f 70%);border-radius:50%;box-shadow:0 0 25px rgba(255,255,200,0.6);animation:pulse 6s ease-in-out infinite, tilt 12s ease-in-out infinite}
+
+    @keyframes pulse{0%,100%{box-shadow:0 0 25px rgba(255,255,200,0.6)}50%{box-shadow:0 0 45px rgba(255,255,220,0.9)}}
+    @keyframes tilt{0%,100%{transform:translateX(-50%) rotate(0deg)}50%{transform:translateX(-50%) rotate(4deg)}}
+
+    .sticker{position:absolute;top:50px;left:50%;transform:translateX(-50%);width:100px;height:100px;pointer-events:none}
+
+    .cta{display:flex;gap:10px;justify-content:center;margin-top:16px}
+    a.button{display:inline-block;padding:10px 14px;border-radius:12px;background:transparent;border:1px solid rgba(255,255,255,0.06);color:inherit;text-decoration:none;font-weight:600}
+    a.prank{background:linear-gradient(90deg,#ffb86b,#ffd9b8);color:#071028;border:0}
+
+    .note{font-size:12px;color:var(--muted);margin-top:12px}
+
+    @media (max-width:400px){.card{width:90%}}
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="anim-wrap" aria-hidden="true">
+      <div class="moon"></div>
+      <img class="sticker" src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExcGk0bHl1MWxjYTgxcGlydTU3NzcxdngxbTkxMGY2YTMyMGQzb3FneSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/xT5P0xr3oUJM1xNH5S/giphy.gif" alt="laughing sticker">
+    </div>
+    <div class="badge">Moon Light is a Liar</div>
+    <h1>Ha, biroz chuv tushkazding</h1>
+    <p>Yolgʻon gohida kulgili tuyuladi, lekin baribir ishonchni sinaydi.</p>
+
+    <div class="cta">
+      <a class="button" href="#" onclick="alert('Nope! This is a playful demo — replace the link with yours if you must.');return false;">Aslida nima bo‘ldi?</a>
+      <a class="button prank" href="https://example.com" target="_blank" rel="noopener">Chiqqan sahifa</a>
+    </div>
+  </div>
+</body>
+</html>
